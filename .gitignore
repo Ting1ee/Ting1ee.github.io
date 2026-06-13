@@ -1,0 +1,14 @@
+# Local dev / editor config
+.claude/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temp build artifacts
+_*.html
+vimeo-data.json
